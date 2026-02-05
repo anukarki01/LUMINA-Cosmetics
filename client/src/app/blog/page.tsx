@@ -16,7 +16,7 @@ const BLOG_POSTS = [
         excerpt: "Beauty is more than skin deep. Learn how to incorporate mindfulness into your morning skincare ritual.",
         category: "Rituals",
         date: "Feb 12, 2026",
-        image: "https://images.unsplash.com/photo-1540555700478-4be289fbecee?auto=format&fit=crop&q=80&w=800"
+        image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=800"
     },
     {
         id: 3,
@@ -24,7 +24,7 @@ const BLOG_POSTS = [
         excerpt: "A deep dive into LUMINA's journey towards zero-waste packaging and ethically sourced ingredients.",
         category: "Sustainability",
         date: "Feb 10, 2026",
-        image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=800"
+        image: "https://images.unsplash.com/photo-1594465919760-441fe5908ab0?auto=format&fit=crop&q=80&w=800"
     },
     {
         id: 4,
@@ -32,7 +32,7 @@ const BLOG_POSTS = [
         excerpt: "Tips and tricks from our head artist on achieving a flawless, breathable foundation finish.",
         category: "Makeup",
         date: "Feb 05, 2026",
-        image: "https://images.unsplash.com/photo-1599733589046-10c005739ef0?auto=format&fit=crop&q=80&w=800"
+        image: "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&q=80&w=800"
     }
 ];
 

@@ -7,7 +7,7 @@ const MOCK_PRODUCTS = [
     { id: 2, name: "Hydrating Moisturizer", price: 4500, category: "Skincare", image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&q=80&w=800" },
     { id: 3, name: "Matte Lipstick", price: 2500, category: "Makeup", image: "https://images.unsplash.com/photo-1586776977607-310e9c725c37?auto=format&fit=crop&q=80&w=800", badge: "Trending" },
     { id: 4, name: "Velvet Foundation", price: 5500, category: "Makeup", image: "https://images.unsplash.com/photo-1599733589046-10c005739ef0?auto=format&fit=crop&q=80&w=800" },
-    { id: 5, name: "Glow Night Cream", price: 9500, category: "Skincare", image: "https://images.unsplash.com/photo-1540555700478-4be289fbecee?auto=format&fit=crop&q=80&w=800", badge: "New" },
+    { id: 5, name: "Glow Night Cream", price: 9500, category: "Skincare", image: "https://images.unsplash.com/photo-1629732047847-50bad7558259?auto=format&fit=crop&q=80&w=800", badge: "New" },
     { id: 6, name: "Silk Shampoo", price: 3500, category: "Haircare", image: "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&q=80&w=800" },
     { id: 7, name: "Gold Face Oil", price: 12500, category: "Skincare", image: "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?auto=format&fit=crop&q=80&w=800", badge: "Luxury" },
     { id: 8, name: "Rosy Blush", price: 1800, category: "Makeup", image: "https://images.unsplash.com/photo-1596462502278-27bfdc4033c8?auto=format&fit=crop&q=80&w=800" },
