@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #1A1A1A;
+  --primary: #2D1A12;
+  --on-primary: #FFFFFF;
+  --secondary: #B8860B;
+  --on-secondary: #FFFFFF;
+  --accent: #F2E8DF;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121212;
+    --foreground: #F5F5F5;
+    --primary: #F5F5F5;
+    --on-primary: #121212;
+    --secondary: #D4AF37;
+    --on-secondary: #121212;
+    --accent: #2A2A2A;
+  }
+}
+
+.aesthetic-pink {
+  --background: #F2ECE9;
+  --foreground: #3A2D28;
+  --primary: #3A2D28;
+  --on-primary: #FFFFFF;
+  --secondary: #B08968;
+  --on-secondary: #FFFFFF;
+  --accent: #D8CFCA;
+}
+
+.radiance {
+  --background: #121212;
+  --foreground: #F5F5F5;
+  --primary: #F5F5F5;
+  --on-primary: #121212;
+  --secondary: #B8860B;
+  --on-secondary: #121212;
+  --accent: #2A2A2A;
+}
+
+@layer utilities {
+  .animate-fade-in-up {
+    animation: fade-in-up 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    opacity: 0;
+  }
+
+  .animate-slide-up {
+    animation: slide-up 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+}
